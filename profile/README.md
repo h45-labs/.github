@@ -8,7 +8,8 @@ Independent software workshop building deterministic systems software, security 
 
 - **Studio Hub:** [h45sh.com](https://h45sh.com)
 - **Engineering & R&D Lab:** [labs.h45sh.com](https://labs.h45sh.com)
-- **Contact:** [hello@h45sh.com](mailto:hello@h45sh.com) · **Security:** [security@h45sh.com](mailto:security@h45sh.com)
+- **Contact:** [hello@h45sh.com](mailto:hello@h45sh.com)
+- **Security:** [security@h45sh.com](mailto:security@h45sh.com)
 
 ---
 
